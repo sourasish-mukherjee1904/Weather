@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sample Form</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+     <link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+    <div id="main">
+    <h1 class="white">Enter City</h1>
+    <form class="white" method="POST" action="/submit">
+        <input id="input_box" class="white" type="text" name="username">
+        <button class="white" id="input_button" type="submit">Submit</button>
+    </form>
+     {% if response8 %}
+        <p id="city_name">{{ response8 }}</p>
+    {% endif %}
+    <img src="https://openweathermap.org/img/wn/{{response7}}@2x.png" alt="">
+
+    {% if response3 %}
+        <p id="temp">{{ response3 }}°C</p>
+    {% endif %}
+
+    {% if response4 %}
+        <p id="feels_like">Feels like: {{ response4 }}°C</p>
+    {% endif %}
+
+    {% if response1 %}
+        <p>{{ response1 }}</p>
+    {% endif %}
+
+    {% if response2 %}
+        <p>{{ response2 }}</p>
+    {% endif %}
+
+    
+
+    
+
+    {% if response5 %}
+        <p>💧{{ response5 }}%</p>
+    {% endif %}
+
+    {% if response6 %}
+        <p>💨{{ response6 }} km/h</p>
+    {% endif %}
+</div>
+</body>
+</html>
+<!-- http://127.0.0.1:5000/ -->
